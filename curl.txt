@@ -1,0 +1,17 @@
+curl -X POST http://localhost:8080/users \
+-H "Content-Type: application/json" \
+-d '{
+  "id": 3,
+  "name": "Petr",
+  "email": "petr@mail.com"
+}'
+
+
+curl http://localhost:8080/users
+
+curl -X POST http://localhost:8080/users \
+-H "Content-Type: application/json" \
+-d '{
+  "name": "MLAHA",
+  "email": "MLAHA@mail.com"
+}'
